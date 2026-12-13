@@ -11,6 +11,11 @@
   <a href="https://leetcode.com/u/kumarswami106/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <img src="https://img.shields.io/badge/Hyderabad,_India-4A4A4A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Hyderabad, India"/>
 </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Kumarswami22&style=for-the-badge&color=2F81F7&label=Profile+views" alt="Profile views"/>
+  <img src="https://img.shields.io/badge/Open_to_work-AI%2FML_Engineer-2ea44f?style=for-the-badge" alt="Open to work"/>
+  <img src="https://img.shields.io/badge/Experience-1.5_years-8A2BE2?style=for-the-badge" alt="Experience"/>
+</p>
 
 ---
 
