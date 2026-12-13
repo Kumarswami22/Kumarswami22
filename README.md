@@ -14,7 +14,7 @@
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Open_to_work-AI%2FML_%7C_GenAI_Engineer-2ea44f?style=for-the-badge" alt="Open to work"/>
-  <img src="https://komarev.com/ghpvc/?username=Kumarswami22&style=for-the-badge&color=2F81F7&label=Profile+views" alt="Profile views"/>
+  <img src="https://img.shields.io/badge/3-Production--grade_AI_projects-2F81F7?style=for-the-badge" alt="3 production-grade AI projects"/>
 </p>
 
 ---
