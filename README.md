@@ -131,6 +131,14 @@ A RAG system over 2,000 technical documents with LLaMA 3.1 and FAISS, served thr
 
 ---
 
+## 🧩 Problem solving
+
+<p align="center">
+  <a href="https://leetcode.com/u/kumarswami106/"><img src="https://leetcard.jacoblin.cool/kumarswami106?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats"/></a>
+</p>
+
+---
+
 ## 🎓 Education
 
 **B.Tech in Data Science**, Hyderabad Institute of Technology and Management (2021 to 2025)
